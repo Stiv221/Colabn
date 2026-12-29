@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b8y2p3m7l7j8d"]
+
+[node name="Casa" type="Node3D"]
+
+[node name="EstructuraCompleta" type="CSGCombiner3D" parent="."]
+use_collision = true
+
+[node name="ParedesExteriores" type="CSGBox3D" parent="EstructuraCompleta"]
+size = Vector3(8, 4, 8)
+
+[node name="HuecoInterior" type="CSGBox3D" parent="EstructuraCompleta"]
+operation = 2
+size = Vector3(7.4, 3.8, 7.4)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+
+[node name="Puerta" type="CSGBox3D" parent="EstructuraCompleta"]
+operation = 2
+size = Vector3(2, 2.5, 1.2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7, 4)
+
+[node name="Techo" type="CSGPolygon3D" parent="EstructuraCompleta"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 8, 0, 2, 0)
+polygon = PackedVector2Array(-4.2, 0, 0, 2.5, 4.2, 0)

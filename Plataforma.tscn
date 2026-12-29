@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ccp7m3y4r3np1"]
+
+[node name="Plataforma" type="Node3D"]
+
+[node name="Suelo" type="CSGBox3D" parent="."]
+use_collision = true
+size = Vector3(50, 1, 50)
