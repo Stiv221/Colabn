@@ -1,3 +1,7 @@
+# Godot 4 gitignore
 .godot/
-*.translation
-*.mono/
+*.tmp
+*.log
+export_presets.cfg
+builds/
+.import/
